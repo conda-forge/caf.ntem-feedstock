@@ -1,5 +1,5 @@
 {% set name = "caf.ntem" %}
-{% set version = "0.3.0" %}
+{% set version = "0.3.1" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/caf_ntem-{{ version }}.tar.gz
-  sha256: 81e0e816859b96a1c0bfc765f575a647f979719ed1ec2ab06fcb7fb8448438de
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/caf_ntem-{{ version }}.tar.gz
+  sha256: 41d1d5c74b03bafde7cfb2649c411a9e0ea7ca56302a817c03f68299b0c8d634
 
 build:
   entry_points:
